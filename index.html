@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install EasyCrop</title>
+<style>
+  :root {
+    --bg: #f6f4f1; --card: #ffffff; --text: #1d1d1f; --muted: #55555a; --line: #e3dfda;
+    --accent: #c2456e; --accent-text: #ffffff; --code: #f1eee9; --ok: #1f7a3d; --key: #fbfaf8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1b1b1d; --card: #26262a; --text: #f2f2f4; --muted: #b4b4bb; --line: #3a3a40;
+            --accent: #e0668f; --accent-text: #ffffff; --code: #1f1f23; --ok: #5fd08a; --key: #34343a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 21px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 80px; }
+  header { display: flex; align-items: center; gap: 18px; margin-bottom: 8px; }
+  header img { width: 76px; height: 76px; }
+  h1 { font-size: 40px; font-weight: 600; margin: 0; }
+  .lead { color: var(--muted); font-size: 22px; margin: 6px 0 30px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+          padding: 24px 26px; margin: 0 0 18px; display: flex; gap: 20px; }
+  .num { flex: 0 0 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--accent-text);
+         font-size: 26px; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+  .step h2 { font-size: 25px; font-weight: 600; margin: 6px 0 10px; }
+  .step p { margin: 0 0 10px; }
+  .body { flex: 1; min-width: 0; }
+  button.copy { font: inherit; font-size: 24px; font-weight: 600; background: var(--accent); color: var(--accent-text);
+                border: 0; border-radius: 14px; padding: 18px 30px; cursor: pointer; width: 100%; margin: 6px 0 12px; }
+  button.copy:hover { filter: brightness(0.93); }
+  button.copy.done { background: var(--ok); }
+  code.line { display: block; background: var(--code); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+              font: 15px/1.4 ui-monospace, Menlo, monospace; word-break: break-all; color: var(--muted); user-select: all; }
+  kbd { display: inline-block; min-width: 46px; text-align: center; background: var(--key); border: 1px solid var(--line);
+        border-bottom-width: 4px; border-radius: 10px; padding: 4px 12px; font: 600 21px -apple-system, sans-serif; margin: 0 2px; }
+  .plus { color: var(--muted); margin: 0 4px; }
+  .note { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px 26px; margin-top: 28px; }
+  .note h3 { margin: 0 0 8px; font-size: 22px; font-weight: 600; }
+  .note ul { margin: 0; padding-left: 22px; }
+  .note li { margin: 6px 0; }
+  details { margin-top: 18px; color: var(--muted); }
+  details summary { cursor: pointer; font-size: 19px; }
+  details ol { padding-left: 24px; }
+  a { color: var(--accent); }
+  @media (max-width: 560px) { body { font-size: 19px; } h1 { font-size: 32px; } .step { padding: 18px; gap: 14px; } .num { flex-basis: 40px; height: 40px; font-size: 22px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div><h1>Install EasyCrop</h1></div>
+  </header>
+  <p class="lead">Crop your pictures at full size – no more tiny downloads. Installing takes about one minute.</p>
+
+  <section class="step">
+    <div class="num">1</div>
+    <div class="body">
+      <h2>Click the big button</h2>
+      <button class="copy" id="copy">Copy the install line</button>
+      <code class="line" id="cmd">curl -fsSL https://tyrvo.github.io/easycrop/install.sh | bash</code>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">2</div>
+    <div class="body">
+      <h2>Open Terminal</h2>
+      <p>Press these two keys together: <kbd>⌘ command</kbd><span class="plus">+</span><kbd>space</kbd></p>
+      <p>Type <strong>Terminal</strong> and press <kbd>return</kbd></p>
+    </div>
+  </section>
+
+  <section class="step">
+    <div class="num">3</div>
+    <div class="body">
+      <h2>Paste and press Return</h2>
+      <p>In the Terminal window press <kbd>⌘ command</kbd><span class="plus">+</span><kbd>V</kbd>, then press <kbd>return</kbd></p>
+      <p>Wait a few seconds until you see <strong>“✓ Done!”</strong>. EasyCrop opens by itself. You can close Terminal.</p>
+    </div>
+  </section>
+
+  <div class="note">
+    <h3>Good to know</h3>
+    <ul>
+      <li>Next time, open EasyCrop from <strong>Launchpad</strong> or the <strong>Applications</strong> folder.</li>
+      <li>The first time you save, your Mac may ask if EasyCrop can use your <strong>Downloads</strong> folder. Click <strong>Allow</strong>.</li>
+      <li>Your original pictures are never changed – EasyCrop always saves a new copy.</li>
+      <li>Updates install themselves. When you see “A new version is ready”, click <strong>Restart Now</strong>.</li>
+      <li>If something goes wrong, EasyCrop shows an error code (like E201). Send it to Hasan.</li>
+    </ul>
+  </div>
+
+  <details>
+    <summary>Another way (without Terminal)</summary>
+    <ol>
+      <li>Download <a href="https://github.com/tyrvo/easycrop/releases/latest/download/EasyCrop.zip">EasyCrop.zip</a> and double-click it.</li>
+      <li>Drag <strong>EasyCrop</strong> into the <strong>Applications</strong> folder and double-click it.</li>
+      <li>If the Mac says it can't be opened: click <strong>Done</strong>, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. This is only needed once.</li>
+    </ol>
+  </details>
+</main>
+<script>
+  const btn = document.getElementById('copy');
+  const cmd = document.getElementById('cmd').textContent.trim();
+  btn.addEventListener('click', async () => {
+    let ok = false;
+    try { await navigator.clipboard.writeText(cmd); ok = true; } catch (e) {
+      const t = document.createElement('textarea'); t.value = cmd; document.body.appendChild(t); t.select();
+      try { ok = document.execCommand('copy'); } catch (e2) {} t.remove();
+    }
+    btn.textContent = ok ? '✓ Copied! Now do step 2' : 'Please select the grey line and copy it';
+    btn.classList.toggle('done', ok);
+  });
+</script>
+</body>
+</html>
