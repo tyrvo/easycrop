@@ -41,7 +41,8 @@
   .note h3 { margin: 0 0 8px; font-size: 22px; font-weight: 600; }
   .note ul { margin: 0; padding-left: 22px; }
   .note li { margin: 6px 0; }
-  details { margin-top: 18px; color: var(--muted); }
+  details { margin-top: 18px; }
+  details li { margin: 8px 0; }
   details summary { cursor: pointer; font-size: 19px; }
   details ol { padding-left: 24px; }
   a { color: var(--accent); }
@@ -95,11 +96,13 @@
   </div>
 
   <details>
-    <summary>Another way (without Terminal)</summary>
+    <summary>Another way, only clicking (if Terminal doesn't work)</summary>
     <ol>
-      <li>Download <a href="https://github.com/tyrvo/easycrop/releases/latest/download/EasyCrop.zip">EasyCrop.zip</a> and double-click it.</li>
-      <li>Drag <strong>EasyCrop</strong> into the <strong>Applications</strong> folder and double-click it.</li>
-      <li>If the Mac says it can't be opened: click <strong>Done</strong>, open <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. This is only needed once.</li>
+      <li><a href="https://github.com/tyrvo/easycrop/releases/latest/download/EasyCrop.zip"><strong>Click here to download EasyCrop</strong></a>.</li>
+      <li>Open your <strong>Downloads</strong> folder and double-click <strong>EasyCrop</strong> (if you see <em>EasyCrop.zip</em>, double-click that first).</li>
+      <li>Your Mac says EasyCrop can't be opened (or “Not Opened”). Click <strong>Done</strong> (or <strong>OK</strong>). This is normal, only the first time.</li>
+      <li><a href="x-apple.systempreferences:com.apple.preference.security?General"><strong>Click here to open Privacy &amp; Security</strong></a> (if asked, allow it to open System Settings). Scroll down and click <strong>Open Anyway</strong>, type your Mac password, then click <strong>Open Anyway</strong> again.</li>
+      <li>EasyCrop opens and asks to move itself to Applications. Click <strong>Move to Applications</strong>. Done!</li>
     </ol>
   </details>
 </main>
